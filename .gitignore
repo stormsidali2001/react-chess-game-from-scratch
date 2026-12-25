@@ -37,3 +37,17 @@ pnpm-debug.log*
 
 # vercel
 .vercel
+
+# cleanup-snapshot defaults
+node_modules/
+.venv/
+venv/
+__pycache__/
+.next/
+.turbo/
+.env
+.env.local
+.env.*.local
+.DS_Store
+.ipynb_checkpoints/
+.pytest_cache/
